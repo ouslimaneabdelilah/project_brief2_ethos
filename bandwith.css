@@ -264,6 +264,7 @@ border-top-left-radius: 10px 8px;
     justify-content: center;
     align-items: center;
     z-index: 999;
+    backdrop-filter: blur(4px);
 }
 
 .modal:target {
